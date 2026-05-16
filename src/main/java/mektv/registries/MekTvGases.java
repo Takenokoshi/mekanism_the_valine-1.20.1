@@ -30,8 +30,8 @@ public class MekTvGases {
                     new Fuel(() -> 10, () -> FloatingLong.create(2147483647))
             });
 
-    public static final GasRegistryObject<?> THE_IMCOMPARABLE_VALINE = GASES.register(
-            "the_imcomparable_valine", 0xbfbec4, new ChemicalAttribute[] {
+    public static final GasRegistryObject<?> THE_INCOMPARABLE_VALINE = GASES.register(
+            "the_incomparable_valine", 0xbfbec4, new ChemicalAttribute[] {
                     new Fuel(() -> 1000, () -> FloatingLong.MAX_VALUE)
             });
 }

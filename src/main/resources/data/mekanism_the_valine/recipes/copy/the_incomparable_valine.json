@@ -8,11 +8,11 @@
     },
     "gasInput": {
         "amount": 1,
-        "gas": "mekanism_the_valine:the_imcomparable_valine"
+        "gas": "mekanism_the_valine:the_incomparable_valine"
     },
     "gasOutput": {
         "amount": 10000,
-        "gas": "mekanism_the_valine:the_imcomparable_valine"
+        "gas": "mekanism_the_valine:the_incomparable_valine"
     },
     "itemInput": {
         "ingredient": {
